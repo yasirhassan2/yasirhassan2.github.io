@@ -1,0 +1,46 @@
+name: Sync Google Scholar stats
+
+on:
+  schedule:
+    # Every Sunday at 06:00 UTC — keeps citations, h-index and new papers fresh
+    - cron: '0 6 * * 0'
+  workflow_dispatch:        # allows manual trigger from the Actions tab
+  push:
+    paths:
+      - 'scripts/update_scholar.py'
+      - 'config.json'
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Install dependencies
+        run: pip install -r scripts/requirements.txt
+
+      - name: Sync from Google Scholar
+        env:
+          SCHOLAR_ID: ${{ vars.SCHOLAR_ID }}      # optional; config.json also works
+          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}  # optional; more reliable backend
+        run: python scripts/update_scholar.py
+
+      - name: Commit & push updated data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/scholar.json
+          if git diff --cached --quiet; then
+            echo "No changes — data already up to date."
+          else
+            git commit -m "chore: auto-sync Google Scholar stats [skip ci]"
+            git push
+          fi
