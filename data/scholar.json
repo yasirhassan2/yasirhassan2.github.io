@@ -1,0 +1,88 @@
+{
+  "updated": "2026-11-24",
+  "source": "seeded-from-cv",
+  "scholar_url": "https://scholar.google.com/citations?hl=en&user=PASTE_YOUR_GOOGLE_SCHOLAR_USER_ID_HERE",
+  "name": "Yasir Hassan Khachoo",
+  "affiliation": "Politecnico di Bari",
+  "metrics": {
+    "publications": null,
+    "citations": null,
+    "hindex": null,
+    "i10index": null
+  },
+  "cites_per_year": null,
+  "publications": [
+    {
+      "title": "Google Earth Engine Since 2022: A Structured Bibliometric Review of GeoAI-Driven Trends and Applications",
+      "authors": "Y. H. Khachoo, M. Cutugno, U. Robustelli, G. Pugliano",
+      "venue": "Sustainability (MDPI), 18(12), 6241",
+      "year": 2026,
+      "citations": 6,
+      "type": "journal",
+      "link": "https://doi.org/10.3390/su18126241"
+    },
+    {
+      "title": "Statistical, Spatiotemporal, and Forecasting Analysis of Climate Variability and Land Use Land Cover (LULC) Change in the Tisza Watershed",
+      "authors": "Y. H. Khachoo",
+      "venue": "Working paper (in preparation, unpublished)",
+      "year": 2026,
+      "citations": null,
+      "type": "preprint",
+      "link": null
+    },
+    {
+      "title": "Logistics and Sustainability in the Mediterranean: A Critical Review of Challenges and Strategies for Italian Ports",
+      "authors": "A. K. Singh, Y. H. Khachoo, O. R. Belfiore, G. Pugliano, G. D'Urso",
+      "venue": "Digital and Green Transition in Maritime Ports (DGTMP24) — Book of Abstracts, University of Évora, p. 89",
+      "year": 2025,
+      "citations": null,
+      "type": "conference",
+      "link": null
+    },
+    {
+      "title": "Impact of Land Use and Land Cover (LULC) Changes on Carbon Stocks and Economic Implications in Calabria Using Google Earth Engine (GEE)",
+      "authors": "Y. H. Khachoo, M. Cutugno, U. Robustelli, G. Pugliano",
+      "venue": "Sensors (MDPI), 24(17), 5836",
+      "year": 2024,
+      "citations": 47,
+      "type": "journal",
+      "link": "https://doi.org/10.3390/s24175836"
+    },
+    {
+      "title": "Mapping Carbon Dynamics: Remote Sensing Insights into Calabria's Landscapes (Southern Italy)",
+      "authors": "Y. H. Khachoo, M. Cutugno, U. Robustelli, G. Pugliano",
+      "venue": "2024 IEEE Int. Workshop on Metrology for Living Environment (MetroLivEnv), pp. 218–223",
+      "year": 2024,
+      "citations": null,
+      "type": "conference",
+      "link": "https://ieeexplore.ieee.org/document/10743133"
+    },
+    {
+      "title": "Unveiling the Dynamics of Thermal Characteristics Related to LULC Changes via ANN",
+      "authors": "Y. H. Khachoo, M. Cutugno, U. Robustelli, G. Pugliano",
+      "venue": "Sensors (MDPI), 23(15), 7013",
+      "year": 2023,
+      "citations": null,
+      "type": "journal",
+      "link": "https://doi.org/10.3390/s23157013"
+    },
+    {
+      "title": "Investigating Actual and Future Trends of Thermal Characteristics with Satellite Images and Artificial Neural Networks Approach",
+      "authors": "Y. H. Khachoo, M. Cutugno, U. Robustelli, G. Pugliano",
+      "venue": "2023 IEEE Int. Workshop on Metrology for the Sea (MetroSea), pp. 67–72",
+      "year": 2023,
+      "citations": null,
+      "type": "conference",
+      "link": "https://doi.org/10.1109/MetroSea58055.2023.10317327"
+    },
+    {
+      "title": "Machine Learning for Quantification of Land Transitions in Italy Between 2000 and 2018 and Prediction for 2050",
+      "authors": "Y. H. Khachoo, M. Cutugno, U. Robustelli, G. Pugliano",
+      "venue": "2022 IEEE Int. Workshop on Metrology for the Sea (MetroSea), pp. 225–230",
+      "year": 2022,
+      "citations": null,
+      "type": "conference",
+      "link": null
+    }
+  ]
+}
