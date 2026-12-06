@@ -2,7 +2,7 @@
   "name": "Yasir Hassan Khachoo",
   "affiliation": "Researcher, Parthenope University of Naples",
   "metrics": {
-    "citations": 91,
+    "citations": 93,
     "hindex": 4,
     "i10index": 3,
     "publications": 8
@@ -11,7 +11,7 @@
     "2023": 3,
     "2024": 17,
     "2025": 32,
-    "2026": 35
+    "2026": 36
   },
   "publications": [
     {
@@ -38,7 +38,7 @@
       "title": "Impact of land use and land cover (LULC) changes on carbon stocks and economic implications in Calabria using Google Earth Engine (GEE)",
       "venue": "Sensors 24 (17), 5836, 2024",
       "year": 2024,
-      "citations": 47,
+      "citations": 48,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=2I31tAcAAAAJ&citation_for_view=2I31tAcAAAAJ:2osOgNQ5qMEC",
       "authors": null,
       "type": "article",
@@ -48,7 +48,7 @@
       "title": "Mapping carbon dynamics: remote sensing insights into Calabria's Landscapes (Southern Italy)",
       "venue": "2024 IEEE International Workshop on Metrology for Living Environment …, 2024",
       "year": 2024,
-      "citations": 3,
+      "citations": 4,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=2I31tAcAAAAJ&citation_for_view=2I31tAcAAAAJ:9yKSN-GCB0IC",
       "authors": null,
       "type": "article",
@@ -95,7 +95,7 @@
       "on_scholar": true
     }
   ],
-  "updated": "2026-11-29",
+  "updated": "2026-12-06",
   "source": "google-scholar-serpapi",
   "scholar_url": "https://scholar.google.com/citations?hl=en&user=2I31tAcAAAAJ"
 }
